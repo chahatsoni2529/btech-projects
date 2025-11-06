@@ -1,0 +1,54 @@
+body {
+  background-color: #fafafa;
+  font-family: Arial;
+}
+
+.main {
+  width: 700px;
+  margin: 50px auto;
+  display: flex;
+  background-color: white;
+  border: 1px solid #ddd;
+  padding: 20px;
+}
+
+.left {
+  width: 50%;
+  text-align: center;
+}
+
+.right {
+  width: 50%;
+  text-align: center;
+}
+
+h1 {
+  font-family: 'Brush Script MT', cursive;
+}
+
+input {
+  width: 80%;
+  padding: 8px;
+  margin: 5px;
+  border: 1px solid #ccc;
+}
+
+button {
+  width: 85%;
+  padding: 8px;
+  background-color: #0095f6;
+  color: white;
+  border: none;
+  margin-top: 5px;
+}
+
+a {
+  color: #385185;
+  text-decoration: none;
+  font-size: 13px;
+}
+
+p {
+  font-size: 14px;
+  color: #555;
+}
